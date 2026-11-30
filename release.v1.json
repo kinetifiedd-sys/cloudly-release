@@ -1,17 +1,17 @@
-{
+﻿{
     "schema":  1,
     "supportedGameVersion":  "version-2c6fd5e09aaf4cfa",
     "app":  {
                 "version":  "0.4.0",
                 "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0/Cloudly-0.4.0.zip",
-                "sha256":  "05eae750cabe242e227a6d93598a0d8b876870f8b26b885d1d5e59273a3e1ca0",
-                "sizeBytes":  9464641
+                "sha256":  "2df27de6b07a0911611f12bca19f7bcbbdba8d026ab80f1d73c56ee6e16b699b",
+                "sizeBytes":  9470571
             },
     "installer":  {
                       "version":  "0.4.0",
                       "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0/CloudlySetup-0.4.0.exe",
-                      "sha256":  "22e09e55766b5d4157b4039377ec5501d41c38ffefab37291667ebe0654a51b1",
-                      "sizeBytes":  27070464
+                      "sha256":  "c6c1525db6bc47ff5c341818abc1434ea30f2b51ef8a328d0ac5403fb03798d4",
+                      "sizeBytes":  27084288
                   },
     "module":  {
                    "version":  "0.4.0+1",
@@ -19,6 +19,6 @@
                    "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0/cloudlymodule-0.4.0_1.dll",
                    "sha256":  "964906368da695552e3f988137856cad29bb29104d4f3ae6765c7064f9a1bcc7",
                    "sizeBytes":  5524060,
-                   "notes":  "container module, hardened injector, desktop install, version 2c6fd5e09aaf4cfa"
+                   "notes":  "workspace inside install folder, injector staging fix, container module"
                }
 }

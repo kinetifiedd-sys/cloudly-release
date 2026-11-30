@@ -1,0 +1,24 @@
+﻿{
+    "schema":  1,
+    "supportedGameVersion":  "version-2c6fd5e09aaf4cfa",
+    "app":  {
+                "version":  "0.4.0",
+                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0/Cloudly-0.4.0.zip",
+                "sha256":  "05eae750cabe242e227a6d93598a0d8b876870f8b26b885d1d5e59273a3e1ca0",
+                "sizeBytes":  9464641
+            },
+    "installer":  {
+                      "version":  "0.4.0",
+                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0/CloudlySetup-0.4.0.exe",
+                      "sha256":  "8577ca92f66aceac237c098ed50dd41d99fb5f3964d94d3e33367975eb6a8452",
+                      "sizeBytes":  27081216
+                  },
+    "module":  {
+                   "version":  "0.4.0+1",
+                   "robloxVersion":  "version-2c6fd5e09aaf4cfa",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/module-0.4.0/cloudlymodule-0.4.0_1.dll",
+                   "sha256":  "964906368da695552e3f988137856cad29bb29104d4f3ae6765c7064f9a1bcc7",
+                   "sizeBytes":  5524060,
+                   "notes":  "container module, hardened injector, desktop install, version 2c6fd5e09aaf4cfa"
+               }
+}

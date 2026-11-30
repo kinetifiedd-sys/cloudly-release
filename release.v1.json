@@ -10,7 +10,7 @@
     "installer":  {
                       "version":  "0.4.0",
                       "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0/CloudlySetup-0.4.0.exe",
-                      "sha256":  "8577ca92f66aceac237c098ed50dd41d99fb5f3964d94d3e33367975eb6a8452",
+                      "sha256":  "b10f451073d7d876f2f8aae962e43f6ae5412da9f12a79fae9d63f90ccee2444",
                       "sizeBytes":  27081216
                   },
     "module":  {

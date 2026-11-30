@@ -1,4 +1,4 @@
-﻿{
+{
     "schema":  1,
     "supportedGameVersion":  "version-2c6fd5e09aaf4cfa",
     "app":  {
@@ -16,7 +16,7 @@
     "module":  {
                    "version":  "0.4.0+1",
                    "robloxVersion":  "version-2c6fd5e09aaf4cfa",
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/module-0.4.0/cloudlymodule-0.4.0_1.dll",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0/cloudlymodule-0.4.0_1.dll",
                    "sha256":  "964906368da695552e3f988137856cad29bb29104d4f3ae6765c7064f9a1bcc7",
                    "sizeBytes":  5524060,
                    "notes":  "container module, hardened injector, desktop install, version 2c6fd5e09aaf4cfa"

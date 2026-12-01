@@ -2,19 +2,19 @@
     "schema":  1,
     "supportedGameVersion":  "version-2c6fd5e09aaf4cfa",
     "app":  {
-                "version":  "0.4.0+4",
-                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0_4/CloudlySetup-0.4.0_4.exe",
-                "sha256":  "77478732f3320683a92909383680ce7db36a014d124600b93bb169e06c04be76",
-                "sizeBytes":  28206080,
-                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0_4/Cloudly-0.4.0_4.exe",
-                "appExeSha256":  "5f401a4506e59d3c83c36e2b08d3fb3d23e89ea5f4d1a373dbbf7029a38f60a7",
-                "appExeSize":  12539392
+                "version":  "0.4.0+5",
+                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0_5/CloudlySetup-0.4.0_5.exe",
+                "sha256":  "6ebde7a0d9360fa9fb24d4938abe0bedd33cf322cb09b0b9e51982c32380796c",
+                "sizeBytes":  28252672,
+                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0_5/Cloudly-0.4.0_5.exe",
+                "appExeSha256":  "97ed793e777bb6f1f1b58f06156763bb9753040e56a13c0339c454332735b402",
+                "appExeSize":  12585984
             },
     "installer":  {
-                      "version":  "0.4.0+4",
-                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0_4/CloudlySetup-0.4.0_4.exe",
-                      "sha256":  "77478732f3320683a92909383680ce7db36a014d124600b93bb169e06c04be76",
-                      "sizeBytes":  28206080
+                      "version":  "0.4.0+5",
+                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0_5/CloudlySetup-0.4.0_5.exe",
+                      "sha256":  "6ebde7a0d9360fa9fb24d4938abe0bedd33cf322cb09b0b9e51982c32380796c",
+                      "sizeBytes":  28252672
                   },
     "module":  {
                    "version":  "0.4.0+3",

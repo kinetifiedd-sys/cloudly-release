@@ -2,23 +2,23 @@
     "schema":  1,
     "supportedGameVersion":  "version-2c6fd5e09aaf4cfa",
     "app":  {
-                "version":  "0.4.2",
-                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.2/CloudlySetup-0.4.2.exe",
-                "sha256":  "4e29f9e1a0f767c91f2e0f5c34d6a5e90d7e2ae430880df79fe6dccd6a371dac",
-                "sizeBytes":  27946496
+                "version":  "0.4.3",
+                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3/CloudlySetup-0.4.3.exe",
+                "sha256":  "68065740721b468267da7350c2b8a4cb908ec7fe3c924275fe0d01a8cad82060",
+                "sizeBytes":  28182528
             },
     "installer":  {
-                      "version":  "0.4.2",
-                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.2/CloudlySetup-0.4.2.exe",
-                      "sha256":  "4e29f9e1a0f767c91f2e0f5c34d6a5e90d7e2ae430880df79fe6dccd6a371dac",
-                      "sizeBytes":  27946496
+                      "version":  "0.4.3",
+                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3/CloudlySetup-0.4.3.exe",
+                      "sha256":  "68065740721b468267da7350c2b8a4cb908ec7fe3c924275fe0d01a8cad82060",
+                      "sizeBytes":  28182528
                   },
     "module":  {
-                   "version":  "0.4.0+2",
+                   "version":  "0.4.0+3",
                    "robloxVersion":  "version-2c6fd5e09aaf4cfa",
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0/cloudlymodule-0.4.0_2.dll",
-                   "sha256":  "abd666d510fcee0d83beff674e52386652c332a54a26b62fe58204383c9c1bfd",
-                   "sizeBytes":  5524060,
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3/cloudlymodule-0.4.0_3.dll",
+                   "sha256":  "728d01d3d62cf78aa159cbc0eafa773246a008a42e1795516d9093a70ec305cf",
+                   "sizeBytes":  5523968,
                    "notes":  "inject stall fix: throttled raknet watcher and tag guard"
                }
 }

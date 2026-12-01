@@ -2,24 +2,24 @@
     "schema":  1,
     "supportedGameVersion":  "version-2c6fd5e09aaf4cfa",
     "app":  {
-                "version":  "0.4.0+14",
-                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0_14/CloudlySetup-0.4.0_14.exe",
-                "sha256":  "d63d7288d8b907a0f3215d139a0577e172f8c317f68c19147da3970e9bd82661",
+                "version":  "0.4.0+15",
+                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0_15/CloudlySetup-0.4.0_15.exe",
+                "sha256":  "608059ff02f3f8b12c70c48319607eae37d93f3a56dafb4546772594e76b77ae",
                 "sizeBytes":  29245952,
-                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0_14/Cloudly-0.4.0_14.exe",
-                "appExeSha256":  "6e20aee1eb94f16bb48f8affa7997ceaaedaaed031bcf5d282709cd8097feddb",
+                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0_15/Cloudly-0.4.0_15.exe",
+                "appExeSha256":  "a91c0f3112ae6018e4b39d51e4cf2ab3f9e5c61b7c895aebe31edddce4029535",
                 "appExeSize":  13556224
             },
     "installer":  {
-                      "version":  "0.4.0+14",
-                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0_14/CloudlySetup-0.4.0_14.exe",
-                      "sha256":  "d63d7288d8b907a0f3215d139a0577e172f8c317f68c19147da3970e9bd82661",
+                      "version":  "0.4.0+15",
+                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0_15/CloudlySetup-0.4.0_15.exe",
+                      "sha256":  "608059ff02f3f8b12c70c48319607eae37d93f3a56dafb4546772594e76b77ae",
                       "sizeBytes":  29245952
                   },
     "module":  {
                    "version":  "0.4.0+5",
                    "robloxVersion":  "version-2c6fd5e09aaf4cfa",
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0_14/cloudlymodule-0.4.0_5.dll",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0_15/cloudlymodule-0.4.0_5.dll",
                    "sha256":  "89a01c35e11973ee565647d7c05899852f3aa03f3c2bd937a9dc9cda6506c15e",
                    "sizeBytes":  5523456,
                    "notes":  "TPHandler supervisor rewrite: 256-slot trampoline, no vtable free, guarded iterations, place teardown on DataModel loss, re-hook on vtable swap, stall watchdog, unhook on unload"

@@ -3,8 +3,8 @@
     "supportedGameVersion":  "version-2c6fd5e09aaf4cfa",
     "app":  {
                 "version":  "0.4.0",
-                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0/Cloudly-0.4.0.zip",
-                "sha256":  "2df27de6b07a0911611f12bca19f7bcbbdba8d026ab80f1d73c56ee6e16b699b",
+                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0/CloudlySetup-0.4.0.exe",
+                "sha256":  "8b7091e0550c0aeedd2dee974bc52ad5c4671a2ad2ddafe749add02b94e09ab4",
                 "sizeBytes":  9470571
             },
     "installer":  {

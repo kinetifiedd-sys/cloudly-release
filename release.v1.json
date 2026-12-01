@@ -2,16 +2,19 @@
     "schema":  1,
     "supportedGameVersion":  "version-2c6fd5e09aaf4cfa",
     "app":  {
-                "version":  "0.4.3",
-                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3/CloudlySetup-0.4.3.exe",
-                "sha256":  "68065740721b468267da7350c2b8a4cb908ec7fe3c924275fe0d01a8cad82060",
-                "sizeBytes":  28182528
+                "version":  "0.4.4",
+                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.4/CloudlySetup-0.4.4.exe",
+                "sha256":  "17f02d48958f1ead95685b2407a9f30a7642e9a4ef7ce6638d409fef312bd97e",
+                "sizeBytes":  28207616,
+                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.4/Cloudly-0.4.4.exe",
+                "appExeSha256":  "26358630ad3cc66d9c6b92712aa374eed5e94f7f09d60ec5e767d21e3196005a",
+                "appExeSize":  12564992
             },
     "installer":  {
-                      "version":  "0.4.3",
-                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3/CloudlySetup-0.4.3.exe",
-                      "sha256":  "68065740721b468267da7350c2b8a4cb908ec7fe3c924275fe0d01a8cad82060",
-                      "sizeBytes":  28182528
+                      "version":  "0.4.4",
+                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.4/CloudlySetup-0.4.4.exe",
+                      "sha256":  "17f02d48958f1ead95685b2407a9f30a7642e9a4ef7ce6638d409fef312bd97e",
+                      "sizeBytes":  28207616
                   },
     "module":  {
                    "version":  "0.4.0+3",
@@ -20,5 +23,6 @@
                    "sha256":  "728d01d3d62cf78aa159cbc0eafa773246a008a42e1795516d9093a70ec305cf",
                    "sizeBytes":  5523968,
                    "notes":  "inject stall fix: throttled raknet watcher and tag guard"
-               }
+               },
+    "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.4/Cloudly-0.4.4.exe"
 }

@@ -2,7 +2,7 @@
     "schema":  1,
     "supportedGameVersion":  "version-2c6fd5e09aaf4cfa",
     "app":  {
-                "version":  "0.4.4",
+                "version":  "0.4.5",
                 "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.4/CloudlySetup-0.4.4.exe",
                 "sha256":  "17f02d48958f1ead95685b2407a9f30a7642e9a4ef7ce6638d409fef312bd97e",
                 "sizeBytes":  28207616,

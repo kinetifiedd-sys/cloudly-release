@@ -1,4 +1,4 @@
-﻿{
+{
     "schema":  1,
     "supportedGameVersion":  "version-2c6fd5e09aaf4cfa",
     "app":  {
@@ -14,11 +14,11 @@
                       "sizeBytes":  27084288
                   },
     "module":  {
-                   "version":  "0.4.0+1",
+                   "version":  "0.4.0+2",
                    "robloxVersion":  "version-2c6fd5e09aaf4cfa",
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0/cloudlymodule-0.4.0_1.dll",
-                   "sha256":  "964906368da695552e3f988137856cad29bb29104d4f3ae6765c7064f9a1bcc7",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0/cloudlymodule-0.4.0_2.dll",
+                   "sha256":  "abd666d510fcee0d83beff674e52386652c332a54a26b62fe58204383c9c1bfd",
                    "sizeBytes":  5524060,
-                   "notes":  "workspace inside install folder, injector staging fix, container module"
+                   "notes":  "inject stall fix: throttled raknet watcher and tag guard"
                }
 }

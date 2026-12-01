@@ -2,16 +2,16 @@
     "schema":  1,
     "supportedGameVersion":  "version-2c6fd5e09aaf4cfa",
     "app":  {
-                "version":  "0.4.0",
-                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0/CloudlySetup-0.4.0.exe",
-                "sha256":  "8b7091e0550c0aeedd2dee974bc52ad5c4671a2ad2ddafe749add02b94e09ab4",
-                "sizeBytes":  9470571
+                "version":  "0.4.1",
+                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.1/CloudlySetup-0.4.1.exe",
+                "sha256":  "c1ae9d1c6b9ee990883b361b97863e559d9de909073c45608ba953f2935dd578",
+                "sizeBytes":  27799040
             },
     "installer":  {
-                      "version":  "0.4.0",
-                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0/CloudlySetup-0.4.0.exe",
-                      "sha256":  "c6c1525db6bc47ff5c341818abc1434ea30f2b51ef8a328d0ac5403fb03798d4",
-                      "sizeBytes":  27084288
+                      "version":  "0.4.1",
+                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.1/CloudlySetup-0.4.1.exe",
+                      "sha256":  "c1ae9d1c6b9ee990883b361b97863e559d9de909073c45608ba953f2935dd578",
+                      "sizeBytes":  27799040
                   },
     "module":  {
                    "version":  "0.4.0+2",

@@ -2,19 +2,19 @@
     "schema":  1,
     "supportedGameVersion":  "version-2c6fd5e09aaf4cfa",
     "app":  {
-                "version":  "0.4.0+5",
-                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0_5/CloudlySetup-0.4.0_5.exe",
-                "sha256":  "6ebde7a0d9360fa9fb24d4938abe0bedd33cf322cb09b0b9e51982c32380796c",
-                "sizeBytes":  28252672,
-                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0_5/Cloudly-0.4.0_5.exe",
-                "appExeSha256":  "97ed793e777bb6f1f1b58f06156763bb9753040e56a13c0339c454332735b402",
+                "version":  "0.4.0+6",
+                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0_6/CloudlySetup-0.4.0_6.exe",
+                "sha256":  "ce8c30e33f2e6623d8e1270dbbdf5328b3720d997b13da7204c479a3eb371068",
+                "sizeBytes":  28276224,
+                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0_6/Cloudly-0.4.0_6.exe",
+                "appExeSha256":  "2ced0f2d0a4f589bca26bf23e1065d3fe87774d4f5e05613d7a9c0282bbbd903",
                 "appExeSize":  12585984
             },
     "installer":  {
-                      "version":  "0.4.0+5",
-                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0_5/CloudlySetup-0.4.0_5.exe",
-                      "sha256":  "6ebde7a0d9360fa9fb24d4938abe0bedd33cf322cb09b0b9e51982c32380796c",
-                      "sizeBytes":  28252672
+                      "version":  "0.4.0+6",
+                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.0_6/CloudlySetup-0.4.0_6.exe",
+                      "sha256":  "ce8c30e33f2e6623d8e1270dbbdf5328b3720d997b13da7204c479a3eb371068",
+                      "sizeBytes":  28276224
                   },
     "module":  {
                    "version":  "0.4.0+3",

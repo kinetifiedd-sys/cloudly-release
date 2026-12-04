@@ -2,27 +2,32 @@
     "schema":  1,
     "supportedGameVersion":  "version-a6be0dc9d0dd480e",
     "app":  {
-                "version":  "0.4.1+28",
-                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.1_28/CloudlySetup.exe",
-                "sha256":  "1874f1ea12b185415c560474284e3f297a848d28b4fa84303347348f1a0c1571",
-                "sizeBytes":  68932096,
-                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.1_28/Cloudly-0.4.1_28.exe",
-                "appExeSha256":  "c7e5550f821179041db229166ac4d1ec732a33b70e2d2b25d1d1fdfdd765ce06",
-                "appExeSize":  13903360
+                "version":  "0.4.1+29",
+                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.1_29/CloudlySetup.exe",
+                "sha256":  "f2d8fc7f8111571faadebd2331f57708d6580102485a7cad4e47c4c2c0ae0894",
+                "sizeBytes":  68932608,
+                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.1_29/Cloudly-0.4.1_29.exe",
+                "appExeSha256":  "0093c13d43861a90fa871d65561d51f14cc3453a67ae4511317e66f1e9c05fb9",
+                "appExeSize":  13903872
             },
     "installer":  {
-                      "version":  "0.4.1+28",
-                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.1_28/CloudlySetup.exe",
-                      "sha256":  "1874f1ea12b185415c560474284e3f297a848d28b4fa84303347348f1a0c1571",
-                      "sizeBytes":  68932096
+                      "version":  "0.4.1+29",
+                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.1_29/CloudlySetup.exe",
+                      "sha256":  "f2d8fc7f8111571faadebd2331f57708d6580102485a7cad4e47c4c2c0ae0894",
+                      "sizeBytes":  68932608
                   },
     "module":  {
                    "version":  "0.4.1+9",
                    "robloxVersion":  "version-a6be0dc9d0dd480e",
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.1_28/cloudlymodule-0.4.1_9.dll",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.1_29/cloudlymodule-0.4.1_9.dll",
                    "sha256":  "594190fdb2d541105769128a63a834eed0ddc7b897e42bb06511812498f3c5ed",
                    "sizeBytes":  6431744,
                    "notes":  "Roblox 0.749 (version-a6be0dc9d0dd480e): TPHandler/RakNet exit-crash fixes + 0 Luau GC-object detections"
                },
-    "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.1_28/Cloudly-0.4.1_28.exe"
+    "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.1_29/Cloudly-0.4.1_29.exe",
+    "loader":  {
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.1_29/RobloxPlayerBeta.dll",
+                   "sha256":  "29d5fd020f4267c5705acd37ab58de98c33375a40bea2300beca2abcd8c1c51c",
+                   "sizeBytes":  38530560
+               }
 }

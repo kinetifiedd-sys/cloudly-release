@@ -17,12 +17,12 @@
                       "sizeBytes":  69777408
                   },
     "module":  {
-                   "version":  "0.4.1+13",
+                   "version":  "0.4.1+14",
                    "robloxVersion":  "version-a6be0dc9d0dd480e",
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.1_36/cloudlymodule-0.4.1_13.dll",
-                   "sha256":  "d2039e9006cdc14746ac15b5d30efbdb410d4fbb2981057f129481a7ae9905a4",
-                   "sizeBytes":  6702080,
-                   "notes":  "Roblox 0.749 (version-a6be0dc9d0dd480e): Blox Fruits fast place-switch crash fix (RakNet CAS vtable restore, TpHandler/stepHook guards, SafeRead bounds)"
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.1_36/cloudlymodule-0.4.1_14.dll",
+                   "sha256":  "831ef3c5626c675dcc53f68ece12eba1d069a4e8ff100e1a89ed524ac0995083",
+                   "sizeBytes":  6711296,
+                   "notes":  "Roblox 0.749 (version-a6be0dc9d0dd480e): Luarmor network identity headers (WinINet), Blox Fruits teleport fix, diagnostic trace logging removed"
                },
     "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.1_36/Cloudly-0.4.1_36.exe",
     "loader":  {

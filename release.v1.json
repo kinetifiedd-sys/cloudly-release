@@ -17,12 +17,12 @@
                       "sizeBytes":  69777408
                   },
     "module":  {
-                   "version":  "0.4.1+12",
+                   "version":  "0.4.1+13",
                    "robloxVersion":  "version-a6be0dc9d0dd480e",
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.1_36/cloudlymodule-0.4.1_12.dll",
-                   "sha256":  "2fa9facca7c167ab4a73967541dccabae606b705ea0d6a48a7ecab573142297e",
-                   "sizeBytes":  6700032,
-                   "notes":  "Roblox 0.749 (version-a6be0dc9d0dd480e): multi-instance IPC (6969..6984), RakNet teleport fix, exit-crash \u0026 execute fixes"
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.1_36/cloudlymodule-0.4.1_13.dll",
+                   "sha256":  "d2039e9006cdc14746ac15b5d30efbdb410d4fbb2981057f129481a7ae9905a4",
+                   "sizeBytes":  6702080,
+                   "notes":  "Roblox 0.749 (version-a6be0dc9d0dd480e): Blox Fruits fast place-switch crash fix (RakNet CAS vtable restore, TpHandler/stepHook guards, SafeRead bounds)"
                },
     "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.1_36/Cloudly-0.4.1_36.exe",
     "loader":  {

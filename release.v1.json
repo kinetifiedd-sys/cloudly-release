@@ -3,8 +3,8 @@
     "app":  {
                 "version":  "0.4.2",
                 "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.2/CloudlySetup.exe",
-                "sha256":  "0207784e7e18722c1922350cbb2517e693d6090c8cbf6031a2e70c775fda8ded",
-                "sizeBytes":  70670336,
+                "sha256":  "d96113b3a17e26b650c94a4624e968d0ac6780d353c58f2f3907dd3fbb5c36bd",
+                "sizeBytes":  70678016,
                 "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.2/Cloudly-0.4.2.exe",
                 "appExeSha256":  "80558ffe1a2eb3f18f41b1e57d1c627930b1e85b7f868abc09401d49f92b3c03",
                 "appExeSize":  14511104
@@ -12,8 +12,8 @@
     "installer":  {
                       "version":  "0.4.2",
                       "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.2/CloudlySetup.exe",
-                      "sha256":  "0207784e7e18722c1922350cbb2517e693d6090c8cbf6031a2e70c775fda8ded",
-                      "sizeBytes":  70670336
+                      "sha256":  "d96113b3a17e26b650c94a4624e968d0ac6780d353c58f2f3907dd3fbb5c36bd",
+                      "sizeBytes":  70678016
                   },
     "module":  {
                    "version":  "0.4.2",

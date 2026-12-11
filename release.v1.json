@@ -1,32 +1,32 @@
 {
     "schema":  1,
     "app":  {
-                "version":  "0.4.3+9",
-                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_9/CloudlySetup.exe",
-                "sha256":  "66a9c2a454a25bb617fe5af8d3959da1a0cc3fa89838e62d9d37abec509bbd73",
+                "version":  "0.4.3+10",
+                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_10/CloudlySetup.exe",
+                "sha256":  "f1caca4c84894ead0fde723e04141b7dc6a4d8d80e382ac5a7e0a7367281f467",
                 "sizeBytes":  70217216,
-                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_9/Cloudly-0.4.3_9.exe",
-                "appExeSha256":  "9ebbb9569b034bedd84c1b04dba2aa84a0df1d4d795ac74b0dafc8421149e5c4",
-                "appExeSize":  14015488
+                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_10/Cloudly-0.4.3_10.exe",
+                "appExeSha256":  "28e03e87df5c5a07a4ea5ffd5557058d2be450ef73744ca7da1f51420abfe7a8",
+                "appExeSize":  14014976
             },
     "installer":  {
-                      "version":  "0.4.3+9",
-                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_9/CloudlySetup.exe",
-                      "sha256":  "66a9c2a454a25bb617fe5af8d3959da1a0cc3fa89838e62d9d37abec509bbd73",
+                      "version":  "0.4.3+10",
+                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_10/CloudlySetup.exe",
+                      "sha256":  "f1caca4c84894ead0fde723e04141b7dc6a4d8d80e382ac5a7e0a7367281f467",
                       "sizeBytes":  70217216
                   },
     "module":  {
-                   "version":  "0.4.3+9",
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_9/cloudlymodule-0.4.3_9.dll",
-                   "sha256":  "1d6812ffaf89de76335163f9835f7e42d5b37623915e82749753b70905a85b80",
-                   "sizeBytes":  6744576,
-                   "notes":  "Roblox 0.750 (version-70bb79661b974de9): full MCP workflow freedom (observe, interact, control_script for obfuscated/loadstring scripts).",
+                   "version":  "0.4.3+10",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_10/cloudlymodule-0.4.3_10.dll",
+                   "sha256":  "5734617c2e55bc2e51fd7d0e4a553e8ea700c65479a773e338114d24eac972cf",
+                   "sizeBytes":  6745088,
+                   "notes":  "Roblox 0.750 (version-70bb79661b974de9): fixed MCP command queue \u0026 executor park on dispatch: idle, Queued/Dispatching logs, CloudlyRPC mkdir, active PID routing.",
                    "robloxVersion":  "version-70bb79661b974de9"
                },
     "supportedGameVersion":  "version-70bb79661b974de9",
-    "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_9/Cloudly-0.4.3_9.exe",
+    "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_10/Cloudly-0.4.3_10.exe",
     "loader":  {
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_9/RobloxPlayerBeta.dll",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_10/RobloxPlayerBeta.dll",
                    "sha256":  "40501b96363be7162747b893a2d2e90bd6cd336b095196143dad7ee68cbf4937",
                    "sizeBytes":  39377920
                }

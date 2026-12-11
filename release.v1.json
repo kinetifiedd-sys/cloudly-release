@@ -1,32 +1,32 @@
 {
     "schema":  1,
     "app":  {
-                "version":  "0.4.3+13",
-                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_13/CloudlySetup.exe",
-                "sha256":  "083fc1233ec00ced468010ad1911c3e6998bea37371fb5afdfc680b2f514d9f3",
-                "sizeBytes":  70226432,
-                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_13/Cloudly-0.4.3_13.exe",
-                "appExeSha256":  "be52811ba486a721345e06d077edf5493e54adc88109434a42f9fe6624d105a7",
+                "version":  "0.4.3+14",
+                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_14/CloudlySetup.exe",
+                "sha256":  "7543d96aba53b32df36776432f6ebcfb659792bebf33e8acba08779e35ae99ed",
+                "sizeBytes":  70227968,
+                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_14/Cloudly-0.4.3_14.exe",
+                "appExeSha256":  "c0601d2db5952a695817c1862a2e93324dfd46b63032b88a7788c071d4895e7c",
                 "appExeSize":  14014976
             },
     "installer":  {
-                      "version":  "0.4.3+13",
-                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_13/CloudlySetup.exe",
-                      "sha256":  "083fc1233ec00ced468010ad1911c3e6998bea37371fb5afdfc680b2f514d9f3",
-                      "sizeBytes":  70226432
+                      "version":  "0.4.3+14",
+                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_14/CloudlySetup.exe",
+                      "sha256":  "7543d96aba53b32df36776432f6ebcfb659792bebf33e8acba08779e35ae99ed",
+                      "sizeBytes":  70227968
                   },
     "module":  {
-                   "version":  "0.4.3+13",
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_13/cloudlymodule-0.4.3_13.dll",
-                   "sha256":  "583d8481ad8784ccb27b49902bccc6df3052d62527bea06544df26dba28e76b3",
-                   "sizeBytes":  6754304,
-                   "notes":  "Roblox 0.750 (version-70bb79661b974de9): newcclosure(debug.traceback) for Luraph v15.2 + async O1 loadstring + resilient serverhop with TeleportInitFailed retry.",
+                   "version":  "0.4.3+14",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_14/cloudlymodule-0.4.3_14.dll",
+                   "sha256":  "6b3e08295a841792d02e8cf524e77d1c1c99ad89d2ae84e26b982e0bf386a2c1",
+                   "sizeBytes":  6755840,
+                   "notes":  "Roblox 0.750 (version-70bb79661b974de9): game:HttpGet / HttpPost now use Roblox/WinInet User-Agent so loader endpoints serve real scripts instead of anti-scraper decoys.",
                    "robloxVersion":  "version-70bb79661b974de9"
                },
     "supportedGameVersion":  "version-70bb79661b974de9",
-    "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_13/Cloudly-0.4.3_13.exe",
+    "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_14/Cloudly-0.4.3_14.exe",
     "loader":  {
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_13/RobloxPlayerBeta.dll",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.3_14/RobloxPlayerBeta.dll",
                    "sha256":  "40501b96363be7162747b893a2d2e90bd6cd336b095196143dad7ee68cbf4937",
                    "sizeBytes":  39377920
                }

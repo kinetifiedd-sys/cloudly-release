@@ -3,23 +3,23 @@
     "app":  {
                 "version":  "0.4.4",
                 "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.4/CloudlySetup.exe",
-                "sha256":  "5952257ceb08772eeefdf31a7984f9180a7f38e624b634881b72e26bbf6c111e",
-                "sizeBytes":  69047296,
+                "sha256":  "cbcf133db3139d1473f39bb2733e313ccee60af76fc763d690558b73f644fe53",
+                "sizeBytes":  69173760,
                 "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.4/Cloudly-0.4.4.exe",
-                "appExeSha256":  "acf5455fcef9112a381d971250e0a2d5406aff28b6964181206bbf7351565e7d",
-                "appExeSize":  14194688
+                "appExeSha256":  "78caf26825a10bf3bf91ebf50233dce2bb40021cbe3c0179c550cea809fc7f9e",
+                "appExeSize":  14319104
             },
     "installer":  {
                       "version":  "0.4.4",
                       "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.4/CloudlySetup.exe",
-                      "sha256":  "5952257ceb08772eeefdf31a7984f9180a7f38e624b634881b72e26bbf6c111e",
-                      "sizeBytes":  69047296
+                      "sha256":  "cbcf133db3139d1473f39bb2733e313ccee60af76fc763d690558b73f644fe53",
+                      "sizeBytes":  69173760
                   },
     "module":  {
                    "version":  "0.4.4",
                    "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.4/cloudlymodule-0.4.4.dll",
-                   "sha256":  "79ea9d9d44cf3d59d00254ffac301dead885a794959097600a33c0d9e40a9a1a",
-                   "sizeBytes":  6873600,
+                   "sha256":  "b24bafd8405d51078dce0d3ff50256455f3b88c2037db2a5fde0f99dd73f590f",
+                   "sizeBytes":  6875648,
                    "notes":  "Roblox 0.751 (version-dd5930ab197f4590): Cloudly 0.4.4 Major Update (Luau VM 0.751, 96% sUNC, zero Luau violations, UI Supported Build fix).",
                    "robloxVersion":  "version-dd5930ab197f4590"
                },

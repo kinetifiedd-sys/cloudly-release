@@ -1,26 +1,26 @@
 {
     "schema":  1,
     "app":  {
-                "version":  "0.4.4+2",
+                "version":  "0.4.4+3",
                 "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.4/CloudlySetup.exe",
-                "sha256":  "768fc9d4e89474c9b9929bfe0d7fb6ac7664dadf0b57c0a2834a5b24aad8177d",
-                "sizeBytes":  69175808,
+                "sha256":  "90ad9f305a74e6854fdc4749fac8205b7dade28603b6cad247e620f5fa71f03a",
+                "sizeBytes":  69176832,
                 "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.4/Cloudly-0.4.4.exe",
-                "appExeSha256":  "7a699d566be3239fcfcb83583ea0c5555f98762f58f55a3f7556e5bd7c0d9e82",
-                "appExeSize":  14321152
+                "appExeSha256":  "7ce0131d20b2d658f38c41ceb7da34ab61babee5e65004549ad8edd53f2b9c70",
+                "appExeSize":  14322176
             },
     "installer":  {
-                      "version":  "0.4.4+2",
+                      "version":  "0.4.4+3",
                       "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.4/CloudlySetup.exe",
-                      "sha256":  "768fc9d4e89474c9b9929bfe0d7fb6ac7664dadf0b57c0a2834a5b24aad8177d",
-                      "sizeBytes":  69175808
+                      "sha256":  "90ad9f305a74e6854fdc4749fac8205b7dade28603b6cad247e620f5fa71f03a",
+                      "sizeBytes":  69176832
                   },
     "module":  {
                    "version":  "0.4.4",
                    "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.4/cloudlymodule-0.4.4.dll",
                    "sha256":  "1293942e632157c19065d1d4b36b8e6a537a8cb8ce9d373b23f7c1f3bc13810a",
                    "sizeBytes":  6875648,
-                   "notes":  "Roblox 0.751 (version-dd5930ab197f4590): Cloudly 0.4.4+2 (Night Hub / Luraph ScopedScriptable \u0026 namecall_hook VirtualQuery fix, debugLevel fix, 96% sUNC).",
+                   "notes":  "Roblox 0.751 (version-dd5930ab197f4590): Cloudly 0.4.4+3 (fresh module 1293942E deployed: Night Hub / Luraph ScopedScriptable + namecall_hook fixes, debugLevel fix, 96% sUNC).",
                    "robloxVersion":  "version-dd5930ab197f4590"
                },
     "supportedGameVersion":  "version-dd5930ab197f4590",

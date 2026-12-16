@@ -3,23 +3,23 @@
     "app":  {
                 "version":  "0.4.4+2",
                 "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.4/CloudlySetup.exe",
-                "sha256":  "8740b0ffba3ec84f1febba73a458b308025a8854c53746b9c93d3feae60fb218",
-                "sizeBytes":  69174784,
+                "sha256":  "768fc9d4e89474c9b9929bfe0d7fb6ac7664dadf0b57c0a2834a5b24aad8177d",
+                "sizeBytes":  69175808,
                 "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.4/Cloudly-0.4.4.exe",
-                "appExeSha256":  "57f10d3c7f0d7e8746f75002fbb7cf1ad21da9ade3469304359bfdc72b677c5c",
-                "appExeSize":  14320640
+                "appExeSha256":  "7a699d566be3239fcfcb83583ea0c5555f98762f58f55a3f7556e5bd7c0d9e82",
+                "appExeSize":  14321152
             },
     "installer":  {
                       "version":  "0.4.4+2",
                       "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.4/CloudlySetup.exe",
-                      "sha256":  "8740b0ffba3ec84f1febba73a458b308025a8854c53746b9c93d3feae60fb218",
-                      "sizeBytes":  69174784
+                      "sha256":  "768fc9d4e89474c9b9929bfe0d7fb6ac7664dadf0b57c0a2834a5b24aad8177d",
+                      "sizeBytes":  69175808
                   },
     "module":  {
                    "version":  "0.4.4",
                    "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.4/cloudlymodule-0.4.4.dll",
-                   "sha256":  "79628ae0dc1586773579ea0e16a8bb718d99dffd6113b09d30a2de8d17ce2df4",
-                   "sizeBytes":  6875136,
+                   "sha256":  "1293942e632157c19065d1d4b36b8e6a537a8cb8ce9d373b23f7c1f3bc13810a",
+                   "sizeBytes":  6875648,
                    "notes":  "Roblox 0.751 (version-dd5930ab197f4590): Cloudly 0.4.4+2 (Night Hub / Luraph ScopedScriptable \u0026 namecall_hook VirtualQuery fix, debugLevel fix, 96% sUNC).",
                    "robloxVersion":  "version-dd5930ab197f4590"
                },

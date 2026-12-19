@@ -1,33 +1,33 @@
 {
     "schema":  1,
     "app":  {
-                "version":  "0.4.5",
-                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.5/CloudlySetup.exe",
-                "sha256":  "c2b2c0aefecf0a3fc3e728e052063443d5438cb0eb4969e15713144d9839e1c5",
-                "sizeBytes":  69538816,
-                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.5/Cloudly-0.4.5.exe",
-                "appExeSha256":  "b671aab45f0f691d9e8a2bb4fc957cfdc59dd05c4bbf81562c477254c2a605af",
-                "appExeSize":  14739968
+                "version":  "0.4.6",
+                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6/CloudlySetup.exe",
+                "sha256":  "f81732126f9da70b0f49bed16b573264f446898fdfcb7cbafe422e0362698ad9",
+                "sizeBytes":  69539840,
+                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6/Cloudly-0.4.6.exe",
+                "appExeSha256":  "9620cebe5420a912d842d3937bc0137f02ddf5ef8b43879b28161dd246347382",
+                "appExeSize":  14740480
             },
     "installer":  {
-                      "version":  "0.4.5",
-                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.5/CloudlySetup.exe",
-                      "sha256":  "c2b2c0aefecf0a3fc3e728e052063443d5438cb0eb4969e15713144d9839e1c5",
-                      "sizeBytes":  69538816
+                      "version":  "0.4.6",
+                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6/CloudlySetup.exe",
+                      "sha256":  "f81732126f9da70b0f49bed16b573264f446898fdfcb7cbafe422e0362698ad9",
+                      "sizeBytes":  69539840
                   },
     "module":  {
-                   "version":  "0.4.5",
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.5/cloudlymodule-0.4.5.dll",
-                   "sha256":  "f6e444ae8d11a1ac155dd6cb1de9963455897a9fc66c1b7e23cb60ffabe42afc",
-                   "sizeBytes":  6879232,
-                   "notes":  "Cloudly 0.4.5 (Roblox 0.751 / version-43c2aca1168645f1): LuaVMLoad getscriptclosure header fix, TaskScheduler/DataModel offsets for 0.751, stable sUNC (82-83/86), request retry/backoff, WebSocket echo/timeouts/retries, emulator + loader refresh.",
-                   "robloxVersion":  "version-43c2aca1168645f1"
+                   "version":  "0.4.6",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6/cloudlymodule-0.4.6.dll",
+                   "sha256":  "ba4922774c4bb25f23abab109990a0dac09f813e8fa302007d428d8295ebc2e5",
+                   "sizeBytes":  6878720,
+                   "notes":  "Cloudly 0.4.6 (Roblox 0.751.0.7511602 / version-c1f9d027352b4852): FakeDataModelPointer fix (0x940D350), DataModel offsets for c1, sUNC suite verified, emulator/loader refreshed for c1.",
+                   "robloxVersion":  "version-c1f9d027352b4852"
                },
-    "supportedGameVersion":  "version-43c2aca1168645f1",
-    "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.5/Cloudly-0.4.5.exe",
+    "supportedGameVersion":  "version-c1f9d027352b4852",
+    "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6/Cloudly-0.4.6.exe",
     "loader":  {
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.5/RobloxPlayerBeta.dll",
-                   "sha256":  "0c1112c122dcc00edf23072de2d04a4fc3dfc0e8d2c2734cde71c20cafeac9d1",
-                   "sizeBytes":  37804032
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6/RobloxPlayerBeta.dll",
+                   "sha256":  "2f225abb6cdbd0a02fa8d8d044b60cefa5258f48481c434158305f365548be2c",
+                   "sizeBytes":  37805056
                }
 }

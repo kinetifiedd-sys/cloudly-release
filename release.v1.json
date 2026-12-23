@@ -16,11 +16,11 @@
                       "sizeBytes":  71718912
                   },
     "module":  {
-                   "version":  "0.4.6+6",
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6_6/cloudlymodule-0.4.6_6.dll",
-                   "sha256":  "c9288f91e36967ed50a1f03679b23c468df28caaaacb6e602f96172ad8277cde",
-                   "sizeBytes":  6889984,
-                   "notes":  "Cloudly 0.4.6+6: Module optimization release. Lower RAM use and fewer frame drops; cached Drawing and DrawingImmediate render order; faster, lower-allocation decompiler with newer Luau class bytecode support; IPC port fallback and correct port reporting; automatic recovery after script faults; loader guard against mismatched Roblox builds (0xC0000142). Roblox 0.751.0.7511602 (version-c1f9d027352b4852) module and loader.",
+                   "version":  "0.4.6+7",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6_7/cloudlymodule-0.4.6_7.dll",
+                   "sha256":  "970622913cb272f7daccbf31db881862f329adad12cda880859d86ea8e206c50",
+                   "sizeBytes":  6903296,
+                   "notes":  "Cloudly 0.4.6+7: module update - loadstring accepts byte buffers and validates Luau bytecode headers; Luraph/Luarmor bootstrap chain loads; safe table.create handling for Luarmor VM payloads; updated Roblox client offsets for 0.751.0.7511602.",
                    "robloxVersion":  "version-c1f9d027352b4852"
                },
     "supportedGameVersion":  "version-c1f9d027352b4852",

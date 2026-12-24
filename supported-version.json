@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "cloudlyVersion": "0.4.6+11",
+  "cloudlyVersion": "0.4.6+12",
   "supportedGameVersion": "version-c1f9d027352b4852",
   "robloxVersion": "0.751.0.7511602",
-  "note": "Cloudly 0.4.6+11 is built for this exact Roblox client build. Other builds are not supported - the UI checks this file before deploying.",
+  "note": "Cloudly 0.4.6+12 is built for this exact Roblox client build. Other builds are not supported - the UI checks this file before deploying.",
   "updatedAt": "2026-12-24"
 }

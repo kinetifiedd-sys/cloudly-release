@@ -3,23 +3,23 @@
     "app":  {
                 "version":  "0.4.6+11",
                 "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6_11/CloudlySetup.exe",
-                "sha256":  "7b891d83f8b3c2b55aec3b0797d53168ee62b8c0f8349ac4128632ffc7ccfc49",
-                "sizeBytes":  71789056,
+                "sha256":  "daf0d44d7410481f2f639dbfa01a7e3d49b278661608f4a639b6d14714751c16",
+                "sizeBytes":  71806464,
                 "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6_11/Cloudly-0.4.6_11.exe",
-                "appExeSha256":  "a75288beee44d74acf57f1471e7f73be9e6b8b8b63660281100654aef1b427d0",
-                "appExeSize":  16954880
+                "appExeSha256":  "245ad3eec0cedca8681d46e53da8834ae722bdbc88dee2d1affba1dd5dabccb1",
+                "appExeSize":  16970240
             },
     "installer":  {
                       "version":  "0.4.6+11",
                       "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6_11/CloudlySetup.exe",
-                      "sha256":  "7b891d83f8b3c2b55aec3b0797d53168ee62b8c0f8349ac4128632ffc7ccfc49",
-                      "sizeBytes":  71789056
+                      "sha256":  "daf0d44d7410481f2f639dbfa01a7e3d49b278661608f4a639b6d14714751c16",
+                      "sizeBytes":  71806464
                   },
     "module":  {
                    "version":  "0.4.6+11",
                    "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6_11/cloudlymodule-0.4.6_11.dll",
-                   "sha256":  "2d4c14638dd97b02861c4b95cb7ac5ed233406e0ffb24ee0c5575b0a5038e6bc",
-                   "sizeBytes":  6913536,
+                   "sha256":  "eba439fc8030aae93dff8731039a4d2ab531cda76e6b9c89afa5ffc7095f7e56",
+                   "sizeBytes":  6915584,
                    "notes":  "Cloudly 0.4.6+11: Fixed protected (Luraph) scripts like FlowAuth; fixed crashes and freezes on long sessions; fixed leftover debug files in the Roblox folder; executor settings no longer leak into the game environment; new optional Multiple Instances setting (off by default, use at your own risk - Cloudly is not responsible for bans caused by it); improved inject notification. Built for Roblox 0.751.0.7511602 (version-c1f9d027352b4852). Supported build pinned in supported-version.json - do not install this release on other Roblox builds.",
                    "robloxVersion":  "version-c1f9d027352b4852"
                },

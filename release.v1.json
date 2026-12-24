@@ -1,32 +1,32 @@
 {
     "schema":  1,
     "app":  {
-                "version":  "0.4.6+11",
-                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6_11/CloudlySetup.exe",
-                "sha256":  "daf0d44d7410481f2f639dbfa01a7e3d49b278661608f4a639b6d14714751c16",
+                "version":  "0.4.6+12",
+                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6_12/CloudlySetup.exe",
+                "sha256":  "ac973784b317e30faef5d4a404771784cb2ad0d7e21cf4cafdca1c664d7c034b",
                 "sizeBytes":  71806464,
-                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6_11/Cloudly-0.4.6_11.exe",
-                "appExeSha256":  "245ad3eec0cedca8681d46e53da8834ae722bdbc88dee2d1affba1dd5dabccb1",
+                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6_12/Cloudly-0.4.6_12.exe",
+                "appExeSha256":  "6c94b4154c6cbb728cb8fa31607892d863217927f06709b2f24a432bd8678ea4",
                 "appExeSize":  16970240
             },
     "installer":  {
-                      "version":  "0.4.6+11",
-                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6_11/CloudlySetup.exe",
-                      "sha256":  "daf0d44d7410481f2f639dbfa01a7e3d49b278661608f4a639b6d14714751c16",
+                      "version":  "0.4.6+12",
+                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6_12/CloudlySetup.exe",
+                      "sha256":  "ac973784b317e30faef5d4a404771784cb2ad0d7e21cf4cafdca1c664d7c034b",
                       "sizeBytes":  71806464
                   },
     "module":  {
-                   "version":  "0.4.6+11",
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6_11/cloudlymodule-0.4.6_11.dll",
-                   "sha256":  "eba439fc8030aae93dff8731039a4d2ab531cda76e6b9c89afa5ffc7095f7e56",
+                   "version":  "0.4.6+12",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6_12/cloudlymodule-0.4.6_12.dll",
+                   "sha256":  "615a8c4ab07a06d887e75da5a0d0cb97b25c3c5325a86f2f1ca383db70e7dc81",
                    "sizeBytes":  6915584,
-                   "notes":  "Cloudly 0.4.6+11: Luraph/FlowAuth scripts fixed; install detection for WEAO, Bloxstrap, Fishtrap and Voidstrap with a wrong-folder guard (no more 0xC0000142); RakNet support revived for 0.751; optional Multiple Instances setting (off by default, use at your own risk - Cloudly is not responsible for bans caused by it); FPS unlock re-applied so the cap stays above 60 after teleports; refreshed Discord presence with download button; quieter logs and stability fixes. Built for Roblox 0.751.0.7511602 (version-c1f9d027352b4852) - see supported-version.json.",
+                   "notes":  "Cloudly 0.4.6+12: RakNet support revived for the current Roblox build (send/receive hooks); FPS unlock now stays above 60 after teleports; refreshed Discord presence with a download button; quieter, capped log files and stability fixes. Built for Roblox 0.751.0.7511602 (version-c1f9d027352b4852) - see supported-version.json.",
                    "robloxVersion":  "version-c1f9d027352b4852"
                },
     "supportedGameVersion":  "version-c1f9d027352b4852",
-    "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6_11/Cloudly-0.4.6_11.exe",
+    "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6_12/Cloudly-0.4.6_12.exe",
     "loader":  {
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6_11/RobloxPlayerBeta.dll",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6_12/RobloxPlayerBeta.dll",
                    "sha256":  "2f225abb6cdbd0a02fa8d8d044b60cefa5258f48481c434158305f365548be2c",
                    "sizeBytes":  37805056
                }

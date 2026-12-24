@@ -20,7 +20,7 @@
                    "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.6_11/cloudlymodule-0.4.6_11.dll",
                    "sha256":  "eba439fc8030aae93dff8731039a4d2ab531cda76e6b9c89afa5ffc7095f7e56",
                    "sizeBytes":  6915584,
-                   "notes":  "Cloudly 0.4.6+11: Fixed protected (Luraph) scripts like FlowAuth; fixed crashes and freezes on long sessions; fixed leftover debug files in the Roblox folder; executor settings no longer leak into the game environment; new optional Multiple Instances setting (off by default, use at your own risk - Cloudly is not responsible for bans caused by it); improved inject notification. Built for Roblox 0.751.0.7511602 (version-c1f9d027352b4852). Supported build pinned in supported-version.json - do not install this release on other Roblox builds.",
+                   "notes":  "Cloudly 0.4.6+11: Luraph/FlowAuth scripts fixed; install detection for WEAO, Bloxstrap, Fishtrap and Voidstrap with a wrong-folder guard (no more 0xC0000142); RakNet support revived for 0.751; optional Multiple Instances setting (off by default, use at your own risk - Cloudly is not responsible for bans caused by it); FPS unlock re-applied so the cap stays above 60 after teleports; refreshed Discord presence with download button; quieter logs and stability fixes. Built for Roblox 0.751.0.7511602 (version-c1f9d027352b4852) - see supported-version.json.",
                    "robloxVersion":  "version-c1f9d027352b4852"
                },
     "supportedGameVersion":  "version-c1f9d027352b4852",

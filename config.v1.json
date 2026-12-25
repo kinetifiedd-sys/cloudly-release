@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "supportedGameVersion": "version-52ce6b53b208434f",
+  "gamePatchDate": "2026-12-25",
+  "status": "operational",
+  "statusMessage": "Roblox build 52ce verified. All execution hooks operational.",
+  "appVersion": "0.4.7+1",
+  "downloadUrl": "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7_1/CloudlySetup.exe"
+}

@@ -1,32 +1,32 @@
 {
     "schema":  1,
     "app":  {
-                "version":  "0.4.7",
-                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7/CloudlySetup.exe",
-                "sha256":  "d892cee5a1fa221acce3addf98fdbd563ad80e185c3d4be96477b623bf1f188a",
+                "version":  "0.4.7+1",
+                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7_1/CloudlySetup.exe",
+                "sha256":  "61c3d4c3687edbafd7ea1ea9e2bbc5cc020b9f0516176326aeb78c8bacf23010",
                 "sizeBytes":  72965120,
-                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7/Cloudly-0.4.7.exe",
-                "appExeSha256":  "144c739beec85e2d5e1cd064e64ec3c09037b481d1330470c9531f6d93675cbe",
+                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7_1/Cloudly-0.4.7_1.exe",
+                "appExeSha256":  "76ca4ccb307d0436a2356bdf6176b2a93124039acd02df9942cb1df9abd62357",
                 "appExeSize":  17895424
             },
     "installer":  {
-                      "version":  "0.4.7",
-                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7/CloudlySetup.exe",
-                      "sha256":  "d892cee5a1fa221acce3addf98fdbd563ad80e185c3d4be96477b623bf1f188a",
+                      "version":  "0.4.7+1",
+                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7_1/CloudlySetup.exe",
+                      "sha256":  "61c3d4c3687edbafd7ea1ea9e2bbc5cc020b9f0516176326aeb78c8bacf23010",
                       "sizeBytes":  72965120
                   },
     "module":  {
-                   "version":  "0.4.7",
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7/cloudlymodule-0.4.7.dll",
-                   "sha256":  "3ce2c047d75d9ea059d322288e04c78955bbbaf6acf22861d1fa0fc8299282d0",
+                   "version":  "0.4.7+1",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7_1/cloudlymodule-0.4.7_1.dll",
+                   "sha256":  "11ef600d1bafcb704995d4bc29288ea8f35a6a76b8eb8e5540ea1d0e846dfe2d",
                    "sizeBytes":  6918656,
-                   "notes":  "Cloudly 0.4.7: new Roblox tab - see all your installations, download the latest Roblox build without leaving Cloudly (verified against the manifest and auto-deployed), and launch the right install in one click; Cloudly can now be your web launcher (roblox-player:// links open your supported install directly, no external weblauncher needed); HWID spoofer removed; updated for Roblox 0.751.0.7511605 (version-52ce6b53b208434f) - see supported-version.json. Older builds are no longer supported.",
+                   "notes":  "Cloudly 0.4.7+1 hotfix: fixed supported-version detection. Older builds kept reporting the previous Roblox build as current because the remote config was fetched from a stale legacy repository; it now reads cloudly-release directly. Everything else from 0.4.7 stays the same: Roblox tab with downloads and one-click launches, built-in web launcher, HWID spoofer removed, updated for Roblox 0.751.0.7511605 (version-52ce6b53b208434f).",
                    "robloxVersion":  "version-52ce6b53b208434f"
                },
     "supportedGameVersion":  "version-52ce6b53b208434f",
-    "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7/Cloudly-0.4.7.exe",
+    "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7_1/Cloudly-0.4.7_1.exe",
     "loader":  {
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7/RobloxPlayerBeta.dll",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7_1/RobloxPlayerBeta.dll",
                    "sha256":  "aad4299ec959ccde949bc0b62fefe3aa705843e5ff24554d56038cf5655d4bca",
                    "sizeBytes":  38035456
                }

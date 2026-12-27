@@ -1,32 +1,32 @@
 {
     "schema":  1,
     "app":  {
-                "version":  "0.4.7+6",
-                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7_6/CloudlySetup.exe",
-                "sha256":  "54f3392e8e12e5447810fa21bdd68cf7cb7659d00d6edc1fc36f4671e5e60c9f",
-                "sizeBytes":  73153024,
-                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7_6/Cloudly-0.4.7_6.exe",
-                "appExeSha256":  "158dd8c6940abe1f63e48d874b3915f0bd3e55dd59d87831f1a850b4eff6eeb1",
+                "version":  "0.4.7+7",
+                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7_7/CloudlySetup.exe",
+                "sha256":  "d7a033aea041225aaad9221378b076556e50e67d4f249fda8c04c83109c079f6",
+                "sizeBytes":  91789312,
+                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7_7/Cloudly-0.4.7_7.exe",
+                "appExeSha256":  "f6ccc218632846f44932b0bd75482f696f8d31d077f9e105d5370d40558ead5f",
                 "appExeSize":  18067456
             },
     "installer":  {
-                      "version":  "0.4.7+6",
-                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7_6/CloudlySetup.exe",
-                      "sha256":  "54f3392e8e12e5447810fa21bdd68cf7cb7659d00d6edc1fc36f4671e5e60c9f",
-                      "sizeBytes":  73153024
+                      "version":  "0.4.7+7",
+                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7_7/CloudlySetup.exe",
+                      "sha256":  "d7a033aea041225aaad9221378b076556e50e67d4f249fda8c04c83109c079f6",
+                      "sizeBytes":  91789312
                   },
     "module":  {
-                   "version":  "0.4.7+6",
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7_6/cloudlymodule-0.4.7_6.dll",
-                   "sha256":  "162d76ca3865126e0812b1d1b4233b54621f3a7fd7eb5691d93fad1a4de1ec5a",
-                   "sizeBytes":  6934528,
-                   "notes":  "Cloudly 0.4.7+6 hotfix: fixed a crash on joining any game. The GUI-snapshot chunk queued before every script was detected by a marker that sat after a newline, so it queued itself forever and the client died on the first dispatch. Markers now sit at the very start of the chunk and detection scans the first 64 bytes. Everything else from 0.4.7+5 (Panic Mode, guided setup, day streak, online counter) is unchanged.",
+                   "version":  "0.4.7+7",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7_7/cloudlymodule-0.4.7_7.dll",
+                   "sha256":  "8a3285bb995e142122429d01137fe53dd99654a6ce0d22f122c90c9b5dbaecd3",
+                   "sizeBytes":  25570816,
+                   "notes":  "Cloudly 0.4.7+7: module hardening release. The module DLL is now VMProtect-processed (selective virtualization of init/decryptor/HWID/panic paths), RTTI is stripped, and all embedded Lua sources are stored encrypted and decrypted only at runtime - static dumps no longer reveal method names or script chunks. No behavior changes: same Panic Mode, guided setup, day streak and online counter from 0.4.7+5, plus the joining-crash fix from 0.4.7+6.",
                    "robloxVersion":  "version-52ce6b53b208434f"
                },
     "supportedGameVersion":  "version-52ce6b53b208434f",
-    "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7_6/Cloudly-0.4.7_6.exe",
+    "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7_7/Cloudly-0.4.7_7.exe",
     "loader":  {
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7_6/RobloxPlayerBeta.dll",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7_7/RobloxPlayerBeta.dll",
                    "sha256":  "aad4299ec959ccde949bc0b62fefe3aa705843e5ff24554d56038cf5655d4bca",
                    "sizeBytes":  38035456
                }

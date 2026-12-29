@@ -3,24 +3,24 @@
     "app":  {
                 "version":  "0.4.9",
                 "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9/CloudlySetup.exe",
-                "sha256":  "a2668f951d866a9b02982ac30bb5c239f701016731ef95db277cd00a4fbc0bfe",
-                "sizeBytes":  94516736,
+                "sha256":  "18b9b2a40513476e9e358791e424266f79ab008943038836818eca43743990dd",
+                "sizeBytes":  94618624,
                 "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9/Cloudly-0.4.9.exe",
-                "appExeSha256":  "e2b0f6434043a2ca8ccd4a250a9f50663113d715631e2871899b6f83957bdb4b",
-                "appExeSize":  18052096
+                "appExeSha256":  "0915bb0c860fda77c7ad92a7295c42140c8ea14d334ee5890d0f05e4500d4b5b",
+                "appExeSize":  18153984
             },
     "installer":  {
                       "version":  "0.4.9",
                       "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9/CloudlySetup.exe",
-                      "sha256":  "a2668f951d866a9b02982ac30bb5c239f701016731ef95db277cd00a4fbc0bfe",
-                      "sizeBytes":  94516736
+                      "sha256":  "18b9b2a40513476e9e358791e424266f79ab008943038836818eca43743990dd",
+                      "sizeBytes":  94618624
                   },
     "module":  {
                    "version":  "0.4.9",
                    "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9/cloudlymodule-0.4.9.dll",
                    "sha256":  "a905b7fa4a97e56a9b901f591cd326144a3f4b6f6e26d244a64ef3b8349489d0",
                    "sizeBytes":  28280832,
-                   "notes":  "Cloudly 0.4.9: a brand-new installer. Downloads resume instead of starting over, every file is checked before it lands, and client builds now install into Cloudly\u0027s own folder. Update recommended for everyone.",
+                   "notes":  "Cloudly 0.4.9: Discord profiles are here (link once, your avatar shows in the app), plus a Community tab with bug reports, ideas, updates and chat. New Stratus installer underneath: downloads resume, every file is verified, and client builds live in Cloudly\u0027s own folder. Full support for the newest Roblox build included.",
                    "robloxVersion":  "version-dad5a61e875c45b3"
                },
     "supportedGameVersion":  "version-dad5a61e875c45b3",

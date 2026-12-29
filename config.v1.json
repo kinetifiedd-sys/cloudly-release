@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "supportedGameVersion": "version-52ce6b53b208434f",
-  "gamePatchDate": "2026-12-25",
+  "supportedGameVersion": "version-dad5a61e875c45b3",
+  "gamePatchDate": "2026-12-29",
   "status": "operational",
-  "statusMessage": "Roblox build 52ce verified. All execution hooks operational.",
-  "appVersion": "0.4.7+11",
-  "downloadUrl": "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.7_11/CloudlySetup.exe"
+  "statusMessage": "Roblox build dad5 verified. All execution hooks operational.",
+  "appVersion": "0.4.8",
+  "downloadUrl": "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.8/CloudlySetup.exe"
 }

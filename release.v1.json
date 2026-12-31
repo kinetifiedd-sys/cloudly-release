@@ -1,33 +1,33 @@
 {
     "schema":  1,
     "app":  {
-                "version":  "0.4.9+4",
-                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_4/CloudlySetup.exe",
-                "sha256":  "3be4859ff3873e7cf5b342ed367ef23d571a02a4ca33f8369eeff8eb8ceedfba",
-                "sizeBytes":  95061504,
-                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_4/Cloudly-0.4.9_4.exe",
-                "appExeSha256":  "288948283570eba14c997fa97fa1b06a092901ef38014a096370f2b2fdda9806",
-                "appExeSize":  18222080
+                "version":  "0.4.9+5",
+                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_5/CloudlySetup.exe",
+                "sha256":  "221c8db4895a6245144f25aa5c43eaa538abe195e994ed798f4c3789ea31951a",
+                "sizeBytes":  95253504,
+                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_5/Cloudly-0.4.9_5.exe",
+                "appExeSha256":  "0f897d7e24fe3fef04a46464aa8de4a90eb44d8fee76305f38abbea943399baf",
+                "appExeSize":  18221568
             },
     "installer":  {
-                      "version":  "0.4.9+4",
-                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_4/CloudlySetup.exe",
-                      "sha256":  "3be4859ff3873e7cf5b342ed367ef23d571a02a4ca33f8369eeff8eb8ceedfba",
-                      "sizeBytes":  95061504
+                      "version":  "0.4.9+5",
+                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_5/CloudlySetup.exe",
+                      "sha256":  "221c8db4895a6245144f25aa5c43eaa538abe195e994ed798f4c3789ea31951a",
+                      "sizeBytes":  95253504
                   },
     "module":  {
-                   "version":  "0.4.9+4",
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_4/cloudlymodule-0.4.9_4.dll",
-                   "sha256":  "c91c36876dd4f0df3dbdd43299bc473e40b17414974b404f118f7dfe8b1f6e99",
-                   "sizeBytes":  28604928,
-                   "notes":  "Cloudly 0.4.9+4 hotfix: fixed UI freezes when executing scripts and the minimize animation glitch, cleaned up small detection traces in the module and loader, and fixed a startup crash window in the loader.",
+                   "version":  "0.4.9+5",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_5/cloudlymodule-0.4.9_5.dll",
+                   "sha256":  "aa2371bf1d100881fc60fbcf877b318958adbe19e0b0e011091941342bc0e355",
+                   "sizeBytes":  28797440,
+                   "notes":  "Cloudly 0.4.9+5 hotfix: fixed the game freezing after a few minutes of script execution.",
                    "robloxVersion":  "version-dad5a61e875c45b3"
                },
     "supportedGameVersion":  "version-dad5a61e875c45b3",
-    "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_4/Cloudly-0.4.9_4.exe",
+    "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_5/Cloudly-0.4.9_5.exe",
     "loader":  {
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_4/RobloxPlayerBeta.dll",
-                   "sha256":  "89f4e1d1378c895e95ec57ac3227762aaf5206f2c913e8adf5a74e5bc99a5122",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_5/RobloxPlayerBeta.dll",
+                   "sha256":  "2e839af53d4c1af4dfcc0f4def6b1209f0d449f1a37a90c101e272934054c765",
                    "sizeBytes":  38118912
                }
 }

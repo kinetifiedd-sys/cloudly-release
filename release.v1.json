@@ -1,33 +1,33 @@
 {
     "schema":  1,
     "app":  {
-                "version":  "0.4.9+5",
-                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_5/CloudlySetup.exe",
-                "sha256":  "221c8db4895a6245144f25aa5c43eaa538abe195e994ed798f4c3789ea31951a",
-                "sizeBytes":  95253504,
-                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_5/Cloudly-0.4.9_5.exe",
-                "appExeSha256":  "0f897d7e24fe3fef04a46464aa8de4a90eb44d8fee76305f38abbea943399baf",
-                "appExeSize":  18221568
+                "version":  "0.4.9+6",
+                "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_6/CloudlySetup.exe",
+                "sha256":  "b56b9e4a284826a7fc9c1939b0b9cdfd22ae8f35c083c7eb0a597516514f2251",
+                "sizeBytes":  97447936,
+                "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_6/Cloudly-0.4.9_6.exe",
+                "appExeSha256":  "6f1bc47e48f75682a42507a4f00090e0937319b61f55489c3ed305069ad3315e",
+                "appExeSize":  18393088
             },
     "installer":  {
-                      "version":  "0.4.9+5",
-                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_5/CloudlySetup.exe",
-                      "sha256":  "221c8db4895a6245144f25aa5c43eaa538abe195e994ed798f4c3789ea31951a",
-                      "sizeBytes":  95253504
+                      "version":  "0.4.9+6",
+                      "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_6/CloudlySetup.exe",
+                      "sha256":  "b56b9e4a284826a7fc9c1939b0b9cdfd22ae8f35c083c7eb0a597516514f2251",
+                      "sizeBytes":  97447936
                   },
     "module":  {
-                   "version":  "0.4.9+5",
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_5/cloudlymodule-0.4.9_5.dll",
-                   "sha256":  "aa2371bf1d100881fc60fbcf877b318958adbe19e0b0e011091941342bc0e355",
-                   "sizeBytes":  28797440,
-                   "notes":  "Cloudly 0.4.9+5 hotfix: fixed the game freezing after a few minutes of script execution.",
+                   "version":  "0.4.9+6",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_6/cloudlymodule-0.4.9_6.dll",
+                   "sha256":  "86bda054a0ce18e31237476d5ccd1d0b2bad738c5d89113661ac15701364fca0",
+                   "sizeBytes":  30820352,
+                   "notes":  "Cloudly 0.4.9+6\n\n+ Streamproof Mirror: script GUIs can now be hidden from recordings and screen shares while you still see them\n+ Open script tabs and unsaved edits are now restored after a restart\n* Fixed script tab renaming\n* Fixed Discord nickname and avatar changes not showing in Cloudly\n* Admin rights are now tied to Discord User ID instead of username\n* Fixed a loader crash on startup",
                    "robloxVersion":  "version-dad5a61e875c45b3"
                },
     "supportedGameVersion":  "version-dad5a61e875c45b3",
-    "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_5/Cloudly-0.4.9_5.exe",
+    "appExeUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_6/Cloudly-0.4.9_6.exe",
     "loader":  {
-                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_5/RobloxPlayerBeta.dll",
-                   "sha256":  "2e839af53d4c1af4dfcc0f4def6b1209f0d449f1a37a90c101e272934054c765",
+                   "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_6/RobloxPlayerBeta.dll",
+                   "sha256":  "35ff9a33059c981fbb1e527f8e5771767e01374823ae3e0f05a70dbbb1d5db55",
                    "sizeBytes":  38118912
                }
 }

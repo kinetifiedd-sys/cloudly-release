@@ -1,9 +1,9 @@
 {
-    "version":  "0.4.9+5",
+    "version":  "0.4.9+6",
     "file":  "CloudlySetup.exe",
-    "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_5/CloudlySetup.exe",
-    "sha256":  "221c8db4895a6245144f25aa5c43eaa538abe195e994ed798f4c3789ea31951a",
-    "sizeBytes":  95253504,
-    "updatedAt":  "2026-12-24",
-    "note":  "Latest Cloudly installer. Built for Roblox version-52ce6b53b208434f (0.751.0.7511605)."
+    "downloadUrl":  "https://github.com/kinetifiedd-sys/cloudly-release/releases/download/v0.4.9_6/CloudlySetup.exe",
+    "sha256":  "b56b9e4a284826a7fc9c1939b0b9cdfd22ae8f35c083c7eb0a597516514f2251",
+    "sizeBytes":  97447936,
+    "updatedAt":  "2027-01-02",
+    "note":  "Latest Cloudly installer. Built for Roblox version-dad5a61e875c45b3 (0.751.0.7511608)."
 }
